@@ -2,7 +2,7 @@
 		xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
 	<modelVersion>4.0.0</modelVersion>
 	<parent>
-		<groupId>io.github.migueljrh.jasperreports</groupId>
+		<groupId>io.github.migueljrh.net.sf.jasperreports</groupId>
 		<artifactId>jasperreports-parent</artifactId>
 		<version>${revision}</version>
 		<relativePath>../pom-parent.xml</relativePath>
@@ -27,43 +27,43 @@
 	</properties>
 	<dependencies>
 		<dependency>
-			<groupId>io.github.migueljrh.jasperreports</groupId>
+			<groupId>io.github.migueljrh.net.sf.jasperreports</groupId>
 			<artifactId>jasperreports</artifactId>
 			<version>${revision}</version>
 			<scope>test</scope>
 		</dependency>
 		<dependency>
-			<groupId>io.github.migueljrh.jasperreports</groupId>
+			<groupId>io.github.migueljrh.net.sf.jasperreports</groupId>
 			<artifactId>jasperreports-barbecue</artifactId>
 			<version>${revision}</version>
 			<scope>test</scope>
 		</dependency>
 		<dependency>
-			<groupId>io.github.migueljrh.jasperreports</groupId>
+			<groupId>io.github.migueljrh.net.sf.jasperreports</groupId>
 			<artifactId>jasperreports-barcode4j</artifactId>
 			<version>${revision}</version>
 			<scope>test</scope>
 		</dependency>
 		<dependency>
-			<groupId>io.github.migueljrh.jasperreports</groupId>
+			<groupId>io.github.migueljrh.net.sf.jasperreports</groupId>
 			<artifactId>jasperreports-data-adapters</artifactId>
 			<version>${revision}</version>
 			<scope>test</scope>
 		</dependency>
 		<dependency>
-			<groupId>io.github.migueljrh.jasperreports</groupId>
+			<groupId>io.github.migueljrh.net.sf.jasperreports</groupId>
 			<artifactId>jasperreports-fonts</artifactId>
 			<version>${revision}</version>
 			<scope>test</scope>
 		</dependency>
 		<dependency>
-			<groupId>io.github.migueljrh.jasperreports</groupId>
+			<groupId>io.github.migueljrh.net.sf.jasperreports</groupId>
 			<artifactId>jasperreports-json</artifactId>
 			<version>${revision}</version>
 			<scope>test</scope>
 		</dependency>
 		<dependency>
-			<groupId>io.github.migueljrh.jasperreports</groupId>
+			<groupId>io.github.migueljrh.net.sf.jasperreports</groupId>
 			<artifactId>jasperreports-interactivity</artifactId>
 			<version>${revision}</version>
 			<scope>test</scope>

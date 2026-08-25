@@ -2,7 +2,7 @@
 		xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
 	<modelVersion>4.0.0</modelVersion>
 	<parent>
-		<groupId>io.github.migueljrh.jasperreports</groupId>
+		<groupId>io.github.migueljrh.net.sf.jasperreports</groupId>
 		<artifactId>jasperreports-parent</artifactId>
 		<version>${revision}</version>
 		<relativePath>../pom-parent.xml</relativePath>
@@ -19,14 +19,14 @@
 	</properties>
 	<dependencies>
 		<dependency>
-			<groupId>io.github.migueljrh.jasperreports</groupId>
+			<groupId>io.github.migueljrh.net.sf.jasperreports</groupId>
 			<artifactId>jasperreports</artifactId>
 			<version>${revision}</version>
 			<scope>compile</scope>
 			<optional>false</optional>
 		</dependency>
 		<dependency>
-			<groupId>io.github.migueljrh.jasperreports</groupId>
+			<groupId>io.github.migueljrh.net.sf.jasperreports</groupId>
 			<artifactId>jasperreports-metadata</artifactId>
 			<version>${revision}</version>
 			<scope>compile</scope>
@@ -65,7 +65,7 @@
 					</compilerArgs>
 					<annotationProcessorPaths>
 						<path>
-							<groupId>io.github.migueljrh.jasperreports</groupId>
+							<groupId>io.github.migueljrh.net.sf.jasperreports</groupId>
 							<artifactId>jasperreports-annotation-processors</artifactId>
 							<version>${revision}</version>
 						</path>
