@@ -2,7 +2,7 @@
 		xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
 	<modelVersion>4.0.0</modelVersion>
 	<parent>
-		<groupId>net.sf.jasperreports</groupId>
+		<groupId>io.github.migueljrh.jasperreports</groupId>
 		<artifactId>jasperreports-ext-parent</artifactId>
 		<version>${revision}</version>
 		<relativePath>../pom-parent.xml</relativePath>
@@ -74,14 +74,14 @@
 			</exclusions>
 		</dependency>
 		<dependency>
-			<groupId>net.sf.jasperreports</groupId>
+			<groupId>io.github.migueljrh.jasperreports</groupId>
 			<artifactId>jasperreports-charts</artifactId>
 			<version>${revision}</version>
 			<scope>compile</scope>
 			<optional>false</optional>
 		</dependency>
 		<dependency>
-			<groupId>net.sf.jasperreports</groupId>
+			<groupId>io.github.migueljrh.jasperreports</groupId>
 			<artifactId>jasperreports-spring</artifactId>
 			<version>${revision}</version>
 			<scope>runtime</scope>
