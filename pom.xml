@@ -34,6 +34,7 @@
 		<module>ext/fastexcel</module>
 		<module>ext/functions</module>
 		<module>ext/google-maps</module>
+		<module>ext/htmlcomponent</module>
 		<module>ext/groovy</module>
 		<module>ext/hibernate</module>
 		<module>ext/hibernate-j2ee</module>
